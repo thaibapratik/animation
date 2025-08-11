@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+	--background: #ffffff;
+	--foreground: #171717;
+}
+
+@theme inline {
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--font-serif: var(--font-prata);
+	/* --font-mono: var(--font-geist-mono);  */
+	--font-sans-serif: var(--font-poppins);
+	--font-inter: var(--font-inter);
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--background: #0a0a0a;
+		--foreground: #ededed;
+	}
+}
+
+.gsap-no-transition {
+	transition: none !important;
+}
+
+/* Base styles for body and links (optional, for a clean look) */
+body {
+	@apply bg-gray-900 text-white font-inter;
+}
+
+a {
+	@apply hover:text-gray-400 transition-colors duration-200;
+}
+
+body {
+	background-color: black;
+	color: var(--foreground);
+	@apply font-sans-serif;
+	@apply !bg-green-300;
+}
+
+main div {
+	@apply rounded-xl;
+}
